@@ -3,7 +3,7 @@
 
 package:
   name: r-rhpcblasctl
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5c889d5b69e264060b9f1f0383c447f594855b8afc15b7d76d39e4d62b946615
 
 build:
-  number: 4
+  number: 5
   rpaths:
     - lib/R/lib/
     - lib/
